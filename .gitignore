@@ -4,3 +4,6 @@ log/
 __pycache__/
 *.pyc
 .vscode/
+src/my_cpp_pkg/
+src/my_py_pkg/
+src/rabbit_py_pkg/
